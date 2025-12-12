@@ -1,0 +1,61 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\black\\.nuget\\packages\\microsoft.aspnetcore.components.webview\\10.0.0\\staticwebassets\\blazor.modules.json",
+      "PackagePath": "staticwebassets\\_framework\\blazor.modules.json"
+    },
+    {
+      "Id": "C:\\Users\\black\\.nuget\\packages\\microsoft.aspnetcore.components.webview\\10.0.0\\staticwebassets\\blazor.webview.js",
+      "PackagePath": "staticwebassets\\_framework\\blazor.webview.js"
+    },
+    {
+      "Id": "c:\\Users\\black\\Music\\crate maui fodler\\MyMauiBlazorApp\\obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\scopedcss\\bundle\\MyMauiBlazorApp.styles.css",
+      "PackagePath": "staticwebassets\\MyMauiBlazorApp.styles.css"
+    },
+    {
+      "Id": "c:\\Users\\black\\Music\\crate maui fodler\\MyMauiBlazorApp\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "c:\\Users\\black\\Music\\crate maui fodler\\MyMauiBlazorApp\\wwwroot\\images\\College.png.jpg",
+      "PackagePath": "staticwebassets\\images\\College.png.jpg"
+    },
+    {
+      "Id": "c:\\Users\\black\\Music\\crate maui fodler\\MyMauiBlazorApp\\wwwroot\\images\\Student.png.jpg",
+      "PackagePath": "staticwebassets\\images\\Student.png.jpg"
+    },
+    {
+      "Id": "c:\\Users\\black\\Music\\crate maui fodler\\MyMauiBlazorApp\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "c:\\Users\\black\\Music\\crate maui fodler\\MyMauiBlazorApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "c:\\Users\\black\\Music\\crate maui fodler\\MyMauiBlazorApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\staticwebassets\\msbuild.MyMauiBlazorApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\staticwebassets\\msbuild.MyMauiBlazorApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\staticwebassets\\msbuild.build.MyMauiBlazorApp.props",
+      "PackagePath": "build\\MyMauiBlazorApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\staticwebassets\\msbuild.buildMultiTargeting.MyMauiBlazorApp.props",
+      "PackagePath": "buildMultiTargeting\\MyMauiBlazorApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net10.0-windows10.0.19041.0\\win-x64\\staticwebassets\\msbuild.buildTransitive.MyMauiBlazorApp.props",
+      "PackagePath": "buildTransitive\\MyMauiBlazorApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

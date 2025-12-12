@@ -1,0 +1,46 @@
+@page "/monkeys"
+
+@code {
+    private class Monkey
+    {
+        public string Name { get; set; } = string.Empty;
+        public string Location { get; set; } = string.Empty;
+        public string Image { get; set; } = string.Empty;
+    }
+
+    private List<Monkey> monkeys = new List<Monkey>
+    {
+        new Monkey
+        {
+            Name = "Baboon",
+            Location = "Africa & Asia",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/baboon.jpg"
+        },
+        new Monkey
+        {
+            Name = "Capuchin Monkey",
+            Location = "Central & South America",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/capuchin.jpg"
+        },
+        new Monkey
+        {
+            Name = "Blue Monkey",
+            Location = "Central and East Africa",
+            Image = "https://raw.githubusercontent.com/jamesmontemagno/app-monkeys/master/bluemonkey.jpg"
+        }
+    };
+}
+
+<h3>Monkey List</h3>
+
+@foreach (var monkey in monkeys)
+{
+    <div style="margin-bottom: 20px; border: 1px solid #ccc; padding: 10px;">
+        @if (!string.IsNullOrEmpty(monkey.Image))
+        {
+            <img src="@monkey.Image" alt="@monkey.Name" style="max-width: 200px; height: auto;" />
+        }
+        <h4>@monkey.Name</h4>
+        <p><strong>Location:</strong> @monkey.Location</p>
+    </div>
+}
